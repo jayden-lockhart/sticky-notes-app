@@ -1,0 +1,21 @@
+{% extends 'base.html' %} 
+{% block title %} 
+  Sticky Notes - {{ page_title }} 
+{% endblock %} 
+{% block content %} 
+  <h2> 
+    {{ page_title }} 
+  </h2> 
+  <ul class="row"> 
+    <a href="{% url 'post_create' %}">Add post</a> 
+      {% for post in posts %} 
+          <li class="col-md-3"> 
+        <a href="{% url 'post_details' pk=post.pk %}">{{ post.title 
+}}</a> 
+        <p> 
+          {{ post.content }} 
+        </p> 
+      </li> 
+    {% endfor %}
+  </ul> 
+{% endblock %}
