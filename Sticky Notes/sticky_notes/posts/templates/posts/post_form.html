@@ -18,8 +18,7 @@
     Post 
   </h2> 
   <form method="post"
-        action="{% if form.instance.pk %}{% url 'post_update' 
-pk=form.instance.pk %}{% else %}{% url 'post_create' %}{% endif %}"> 
+        action="{% if form.instance.pk %}{% url 'post_update' pk=form.instance.pk %}{% else %}{% url 'post_create' %}{% endif %}"> 
     {% csrf_token %} 
     {{ form.as_p }} 
     <button type="submit"> 

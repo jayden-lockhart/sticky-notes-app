@@ -10,8 +10,7 @@
     <a href="{% url 'post_create' %}">Add post</a> 
       {% for post in posts %} 
           <li class="col-md-3"> 
-        <a href="{% url 'post_details' pk=post.pk %}">{{ post.title 
-}}</a> 
+        <a href="{% url 'post_details' pk=post.pk %}">{{ post.title }}</a> 
         <p> 
           {{ post.content }} 
         </p> 
